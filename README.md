@@ -64,7 +64,3 @@ Quantized from an fp16 GGUF. Formats from Q3_K_M down use an imatrix. KL and PPL
 - fp16 baseline PPL on the llama.cpp setup
 - Optional: GSM8K / MMLU, tokens/sec
 - Final report
-
-## Files (Google Drive: `quant_project/`)
-- `kl_results.csv` (own quantizer KL), `llamacpp_results.csv` (llama.cpp results), `kl_vs_bpw.png` (comparison plot)
-- `ref_logits/` (fp16 reference logits), `imatrix.dat` (if copied), `llama_bin.tar.gz` (if saved)
