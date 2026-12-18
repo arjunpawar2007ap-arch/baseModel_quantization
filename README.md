@@ -47,6 +47,8 @@ Quantized from an fp16 GGUF. Formats from Q3_K_M down use an imatrix. KL and PPL
 | Q4_K_M | 4.96 | 2.50 | 12.365 | 0.0710 | 89.9% |
 | Q3_K_M | 4.12 | 2.08 | 13.236 | 0.1561 | 85.1% |
 
+![kl_vs_bpw.png](kl_vs_bpw.png)
+
 ## Findings so far
 - Quality falls gradually down to about 5 bpw, then faster below about 4 bpw.
 - Real formats beat the naive quantizer at 4 to 6 bpw, with roughly 8 to 15x lower KL at a similar size.
